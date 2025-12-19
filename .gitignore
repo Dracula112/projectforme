@@ -1,0 +1,32 @@
+# PHP / XAMPP / general
+/vendor/
+/node_modules/
+/.idea/
+/.vscode/
+.env
+.env.local
+.env.*.local
+*.log
+*.bak.*
+*.sql
+.DS_Store
+Thumbs.db
+
+# IDEs
+*.iml
+
+# macOS
+*.DS_Store
+
+# Windows
+Thumbs.db
+
+# Composer
+composer.phar
+
+# Build artifacts
+dist/
+build/
+
+# Sensitive files
+config.php
